@@ -83,7 +83,7 @@ Later on, you can examine the app settings by going to Clickup API.
  5. You will see your workspace name in the settings if the plugin has successfully authenticated
 
 ```
- <img src="https://i.ibb.co/BH8X0gmf/8.png" width="500">
+ <img src="https://i.ibb.co/BH8X0gmf/8.png" width="400">
 
 ```
 
@@ -96,6 +96,9 @@ Congratulations! You have successfully set up the Clickup Mail Sync Thunderbird 
 ```
 "ClickUp Mail Sync" icon will appear in the upper right corner of your Thunderbird. Additionally, the icon is visible in the message window as well.
 ```
+ <img src="https://i.ibb.co/Hf8rZ9LZ/9.png" width="400">
+
+
 
 ## Authors
 
