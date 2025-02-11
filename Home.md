@@ -67,7 +67,7 @@ Later on, you can examine the app settings by going to Clickup API.
     [Note:] Redirect URI should be a proper URL starting from https://  
             Eg: https://app.clickup.com
 ```
- <img src="https://i.ibb.co/R42SZWbQ/6.png" width="500">
+ <img src="https://i.ibb.co/ZRT7JgwV/6.png" width="500">
 
 ```
 
