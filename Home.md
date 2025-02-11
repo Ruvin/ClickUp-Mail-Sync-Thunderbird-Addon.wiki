@@ -15,7 +15,7 @@ Download the most recent version of the.XPI add-on from [release section](https:
 To manually install it, get into Thunderbird and select Tool > Add-ons > Extensions > Install Add-on from file.
 
 
-#### Step 2 - Configure ClickUp
+#### Step 2 - Configure ClickUp [for more info](https://developer.clickup.com/docs/authentication#step-1-create-an-oauth-app)
 ```
 This plugin needed to be configured with Clickup 0Auth.
 
