@@ -6,7 +6,7 @@
 
 The plugin Conscious ClickUp Thunderbird Mail Sync allows you to sync your Thunderbird emails with ClickUp.
 
-The add-on will work with Thunderbird versions 128 and higher.
+The add-on will work with Thunderbird versions v128 and higher.
 
 ### Installing
 
