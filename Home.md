@@ -15,7 +15,7 @@ Download the most recent version of the.XPI add-on from [release section](https:
 To manually install it, get into Thunderbird and select Tool > Add-ons > Extensions > Install Add-on from file.
 
 
-#### Step 2 - Configure ClickUp [for more info](https://developer.clickup.com/docs/authentication#step-1-create-an-oauth-app)
+#### Step 2 - Configure ClickUp [[for more info](https://developer.clickup.com/docs/authentication#step-1-create-an-oauth-app)]
 ```
 This plugin needed to be configured with Clickup 0Auth.
 
@@ -81,6 +81,11 @@ Later on, you can examine the app settings by going to Clickup API.
 ```
 
  5. You will see your workspace name in the settings if the plugin has successfully authenticated
+
+```
+ <img src="https://i.ibb.co/BH8X0gmf/8.png" width="500">
+
+```
 
 Congratulations! You have successfully set up the Clickup Mail Sync Thunderbird add-on.
 
