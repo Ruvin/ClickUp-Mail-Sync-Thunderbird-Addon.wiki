@@ -86,7 +86,7 @@ Congratulations! You have successfully set up the Clickup Mail Sync Thunderbird 
 
 ```
 
-#### Step 4
+#### Step 4 - Usage
 
 ```
 "ClickUp Mail Sync" icon will appear in the upper right corner of your Thunderbird. Additionally, the icon is visible in the message window as well.
