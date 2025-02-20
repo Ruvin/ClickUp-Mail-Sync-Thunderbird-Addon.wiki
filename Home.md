@@ -6,7 +6,7 @@
 
 A plugin that allows you to store Thunderbird emails in ClickUp
 
-The add-on works with Thunderbird v128 and above
+The add-on works with Thunderbird v115 and above
 
 ### Installing
 
