@@ -6,7 +6,7 @@
 
 A plugin that allows you to store Thunderbird emails in ClickUp
 
-You can use the plugin to save Thunderbird emails in ClickUp, create new Clickup tasks, search Clickup cards using tags, Tasks ID, or Custom ID, and store multiple emails in Clickup cards.  
+You can use the plugin to save Thunderbird emails in ClickUp, create new Clickup tasks, search Clickup cards using tags, Tasks ID/Custom ID and store multiple emails in Clickup cards.  
 
 The add-on works with Thunderbird v115 and above
 
