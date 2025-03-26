@@ -8,7 +8,7 @@ A plugin that allows you to store Thunderbird emails in ClickUp
 
 You can use the plugin to save Thunderbird emails in ClickUp, create new Clickup tasks, search Clickup cards using tags, Tasks ID/Custom ID and store multiple emails in Clickup cards.  
 
-The add-on works with Thunderbird v115 and above
+The add-on works with Thunderbird v128 and above
 
 ### Installing
 
@@ -65,8 +65,8 @@ Later on, you can examine the app settings by going to Clickup API.
 ```
 
  
- 2. Enter Client ID, Client Secret, Redirect URI
-    [Note:] Redirect URI should be a proper URL starting from https://  
+ 2. Enter Client ID, Client Secret
+    [Note:] You don't need to enter Redirect URI, since it already saved (hard-coded) into the settings  
             Eg: https://app.clickup.com
 ```
  <img src="https://i.ibb.co/ZRT7JgwV/6.png" width="500">
