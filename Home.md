@@ -66,10 +66,10 @@ Later on, you can examine the app settings by going to Clickup API.
 
  
  2. Enter Client ID, Client Secret
-    [Note:] You don't need to enter Redirect URI, since it already saved (hard-coded) into the settings  
-            Eg: https://app.clickup.com
+    [Note:] There is no field to enter Redirect URI, since it hard-coded into the script
+            Eg: https://app.clickup.com (make sure to use this URL when you create Clickup API keys)
 ```
- <img src="https://i.ibb.co/ZRT7JgwV/6.png" width="500">
+![cli1](https://github.com/user-attachments/assets/c1e69358-9b72-47bb-be2e-e0bc0c3a0a93)
 
 ```
 
